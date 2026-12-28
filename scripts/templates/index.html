@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Syllabus Flagger</title>
+</head>
+
+<body>
+    <h1>{{ title }}</h1>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="file" name="syllabus" accept=".docx" required>
+        <button type="submit">Check it</button>
+    </form>
+
+    {% if results %}
+        <h2>Results</h2>
+        <ul>
+            {% for r in results %}
+            <li>{{ r }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+</body>
+
+</html>
